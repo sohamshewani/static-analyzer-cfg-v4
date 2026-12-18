@@ -1,0 +1,4 @@
+#!/bin/bash
+
+cmake -E make_directory build
+(cd build && cmake .. && make && ./static-analyzer-cfg-tests)
